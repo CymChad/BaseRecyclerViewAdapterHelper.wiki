@@ -25,7 +25,7 @@ eg: VERSION_CODE =v1.9.8
 
 ```groovy
 dependencies {
-        compile 'com.github.CymChad:BaseRecyclerViewAdapterHelper: v2.0.0'
+        compile 'com.github.CymChad:BaseRecyclerViewAdapterHelper:v2.0.0'
 }
 
 ```
