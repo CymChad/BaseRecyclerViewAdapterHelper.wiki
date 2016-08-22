@@ -1,6 +1,3 @@
-[English](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/HomePage) | [中文](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E9%A6%96%E9%A1%B5)
-
-
 ![Paste_Image.png](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/develop/demo_res/logo.jpg)  
 
 ## Getting started
