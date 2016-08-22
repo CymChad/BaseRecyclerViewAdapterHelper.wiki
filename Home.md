@@ -25,12 +25,12 @@ eg: VERSION_CODE =v1.9.8
 
 ```groovy
 dependencies {
-        compile 'com.github.CymChad:BaseRecyclerViewAdapterHelper: v1.9.8'
+        compile 'com.github.CymChad:BaseRecyclerViewAdapterHelper: v2.0.0'
 }
 
 ```
 
-replace **VERSION_CODE** with real version name such as v1.9.8 released in [Here](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases) 
+replace **VERSION_CODE** with real version name such as v2.0.0 released in [Here](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases) 
 > notice: **Both have to write**, or else can not be loaded successfully.
 
 # What can it do ?
