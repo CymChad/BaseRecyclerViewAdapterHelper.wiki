@@ -61,7 +61,7 @@ replace **VERSION_CODE** with real version name such as v2.0.0 released in [Here
  
          Simple to add custom group view and child view
  		
- - [Use it custom item view type](https://github.com/BaseRecyclerViewAdapterHelper/wiki/Use-it-custom-item-view-type)
+ - [Use it custom item view type](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Use-it-custom-item-view-type)
  
          Support the different custom type of View
  - [Use it setEmptyView](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Use-it-setEmptyView)
