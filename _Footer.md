@@ -1,1 +1,1 @@
-[English](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Home) | [中文](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E9%A6%96%E9%A1%B5)| [关于开发者](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%85%B3%E4%BA%8E%E5%BC%80%E5%8F%91%E8%80%85)
+[English](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Home) | [中文](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E9%A6%96%E9%A1%B5) | [关于开发者](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/%E5%85%B3%E4%BA%8E%E5%BC%80%E5%8F%91%E8%80%85)
