@@ -21,7 +21,7 @@ dependencies {
 }
 
 ```
-eg: VERSION_CODE =v1.9.8
+eg: VERSION_CODE =v2.0.0
 
 ```groovy
 dependencies {
