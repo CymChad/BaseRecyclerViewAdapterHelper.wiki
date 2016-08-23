@@ -5,6 +5,7 @@
 # Getting started
 Register RequestLoadMoreListener ，the sliding back when the last call onLoadMoreRequested Item method.
 ``` java
+mQuickAdapter.openLoadMore(PAGE_SIZE);
 mQuickAdapter.setOnLoadMoreListener(new BaseQuickAdapter.RequestLoadMoreListener() {
             @Override
             public void onLoadMoreRequested() {
