@@ -15,7 +15,7 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
                 .setText(R.id.tweetDate, item.getCreatedAt())
                 .setVisible(R.id.tweetRT, item.isRetweet())
                 .linkify(R.id.tweetText);
-                 Glide.with(mContext).load(item.getUserAvatar()).crossFade().into((ImageView) helper.getView(R.id.iv));
+                 Glide.with(mContext).load(item.getUserAvatar()).crossFade().into((ImageView) viewHolder.getView(R.id.iv));
     }
 }
 ```
