@@ -1,5 +1,3 @@
-![Paste_Image.png](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/develop/demo_res/logo.jpg)  
-
 ## Getting started
 
 Add it in your root build.gradle at the end of repositories:
@@ -73,7 +71,7 @@ replace **VERSION_CODE** with real version name such as 2.1.3 released in [Here]
  - [Expandable Item](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Expandable-Item)
 
           More powerful than ExpandableListView,Support level
- - [Use Custom BaseViewHolder](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Expandable-Item)
+ - [Use Custom BaseViewHolder](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Use-Custom-BaseViewHolder)
 
           Support extended BaseViewHolder
  
