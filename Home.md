@@ -73,5 +73,8 @@ replace **VERSION_CODE** with real version name such as 2.1.3 released in [Here]
  - [Expandable Item](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Expandable-Item)
 
           More powerful than ExpandableListView,Support level
+ - [Use Custom BaseViewHolder](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Expandable-Item)
+
+          Support extended BaseViewHolder
  
  >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
