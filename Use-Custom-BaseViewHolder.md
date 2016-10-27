@@ -1,9 +1,9 @@
 #Getting started
-old
+Before the code
 ```java
 public class QuickAdapter extends BaseQuickAdapter<Status> 
 ```
-new
+Now the code
 ```java
 public class QuickAdapter extends BaseQuickAdapter<Status, BaseViewHolder> 
 ```
