@@ -43,7 +43,7 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 }
 ```
 如有多布局有两行布局的item都是一样的，如图：
-![](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/develop/demo_res/multiple_demo.png)
+![](https://github.com/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_demo.png)
 通过以上图片，我们可以看到，第二行还第三行的item都是ImageView，这个时候ImageView是可以被复用的，我们可以使用`GridLayoutManager`
 ```java
   multipleItemAdapter.setSpanSizeLookup(new BaseQuickAdapter.SpanSizeLookup() {
