@@ -8,11 +8,6 @@ public class MultipleItem implements MultiItemEntity {
     public static final int IMG = 2;
     private int itemType;
 
-
-    public MultipleItem(int itemType, String content) {
-        this.itemType = itemType;
-    }
-
     public MultipleItem(int itemType) {
         this.itemType = itemType;
     }
