@@ -53,7 +53,7 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 }
 ```
 If there are multiple layout item two rows layout is the same, as shown:
-![multiple_demo](https://raw.githubusercontent.com/CymChad/BaseRecyclerViewAdapterHelper/develop/demo_res/multiple_demo.png)
+![multiple_demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_demo.png)
 
 Through the above picture, we can see that the second line is the third line item also ImageView, this time ImageView can be reused, we can use GridLayoutManager
 ``` java
