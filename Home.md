@@ -1,5 +1,5 @@
 ## Getting started
-
+![](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/logo.jpg)
 Add it in your root build.gradle at the end of repositories:
 
 ```groovy
