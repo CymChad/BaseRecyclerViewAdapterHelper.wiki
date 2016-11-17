@@ -20,7 +20,7 @@ public class MultipleItem implements MultiItemEntity {
 ```
 在构造里面`addItemType`绑定type和layout的关系
 ```java
-public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<MultipleItem> {
+public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<MultipleItem, BaseViewHolder> {
 
     public MultipleItemQuickAdapter(List data) {
         super(data);
