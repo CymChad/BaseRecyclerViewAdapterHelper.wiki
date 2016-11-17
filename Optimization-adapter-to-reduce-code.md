@@ -3,7 +3,7 @@
 ![Item View](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/item_view.png)
 ## Getting started
 ```java
-public class QuickAdapter extends BaseQuickAdapter<Status> {
+public class QuickAdapter extends BaseQuickAdapter<Status, BaseViewHolder> {
     public QuickAdapter() {
         super(R.layout.tweet, DataServer.getSampleData());
     }
@@ -24,7 +24,7 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
  1. extend BaseQucikAdapter
 
 ```
-public class YourAdapter extends BaseQuickAdapter<T> {
+public class YourAdapter extends BaseQuickAdapter<T, BaseViewHolder> {
     public YourAdapter(int layoutResId, List data) {
         super(layoutResId, data);
     }
