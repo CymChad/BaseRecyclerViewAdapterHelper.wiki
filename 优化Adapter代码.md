@@ -2,7 +2,7 @@
 ![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/item_view.png)
 #使用代码
 ```java
-public class QuickAdapter extends BaseQuickAdapter<Status> {
+public class QuickAdapter extends BaseQuickAdapter<Status, BaseViewHolder> {
     public QuickAdapter() {
         super(R.layout.tweet, DataServer.getSampleData());
     }
