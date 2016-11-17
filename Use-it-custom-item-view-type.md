@@ -30,7 +30,7 @@ public class MultipleItem implements MultiItemEntity {
 2. binding itemType with layout
 
 ``` java
-public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<MultipleItem> {
+public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<MultipleItem, BaseViewHolder> {
 
     public MultipleItemQuickAdapter(List data) {
         super(data);
