@@ -12,7 +12,7 @@ public class Person {...}
 custom adapter needs to inherit BaseMultiItemQuickAdapter
 
 ``` java
-public class ExpandableItemAdapter extends BaseMultiItemQuickAdapter<MultiItemEntity> { 
+public class ExpandableItemAdapter extends BaseMultiItemQuickAdapter<MultiItemEntity, BaseViewHolder> { 
     public ExpandableItemAdapter(List<MultiItemEntity> data) {    
         super(data);
         addItemType(TYPE_LEVEL_0, R.layout.item_expandable_lv0);   
