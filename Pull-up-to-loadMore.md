@@ -3,46 +3,148 @@
 ![load_more](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/load_more.gif)
 
 # Getting started
-Register RequestLoadMoreListener ，the sliding back when the last call onLoadMoreRequested Item method.
+```java
+// To slide to the last item callback onLoadMoreRequested method.
+mQuickAdapter.setOnLoadMoreListener(RequestLoadMoreListener);
+```
+
 ``` java
-mQuickAdapter.openLoadMore(PAGE_SIZE);
 mQuickAdapter.setOnLoadMoreListener(new BaseQuickAdapter.RequestLoadMoreListener() {
-            @Override
-            public void onLoadMoreRequested() {
-                // to update data
-                mRecyclerView.post(new Runnable() {
+            @Override public void onLoadMoreRequested() {
+                mRecyclerView.postDelayed(new Runnable() {
                     @Override
                     public void run() {
                         if (mCurrentCounter >= TOTAL_COUNTER) {
-                            // loadComplete
-                           mQuickAdapter.loadComplete();
+                            //Data are all loaded.
+                            mQuickAdapter.loadMoreEnd();
                         } else {
-                            // addData
-                            mQuickAdapter.addData(DataServer.getSampleData(PAGE_SIZE));
-                            mCurrentCounter = mQuickAdapter.getData().size();
+                            if (isErr) {
+                                //Successfully get more data
+                                mQuickAdapter.addData(DataServer.getSampleData(PAGE_SIZE));
+                                mCurrentCounter = mQuickAdapter.getData().size();
+                                mQuickAdapter.loadMoreComplete();
+                            } else {
+                                //Get more data failed
+                                isErr = true;
+                                Toast.makeText(PullToRefreshUseActivity.this, R.string.network_err, Toast.LENGTH_LONG).show();
+                                mQuickAdapter.loadMoreFail();
+
+                            }
                         }
                     }
 
-                });
+                }, delayMillis);
             }
         });
 ```
-
-## Set custom loading layout 
-
-``` java
-mQuickAdapter.setLoadingView(customView);
+After loading is completed
+```java
+mQuickAdapter.loadMoreComplete();
 ```
-
-## Add  exception tips
-Call fails to load showLoadMoreFailedView () failed to load footer can be displayed, and click on the footer will reload.
-``` java
-mQuickAdapter.showLoadMoreFailedView();
+Load failed
+```java
+mQuickAdapter.loadMoreFail();
 ```
-## Custom exception tips
-If you want to customize the load failed footer, needs showLoadMoreFailedView () call setLoadMoewFailedView (customView) before passing defined View.
+No more data
+```java 
+mQuickAdapter.loadMoreEnd();
+```
+open or close the load to add more functionality
+```java
+setEnableLoadMore(boolean);
+```
+Pre loading
+```java
+// when the list slide to the bottom of the first Item N (the default is 1), the automatic callback onLoadMoreRequested method.
+setAutoLoadMoreSize (int);
+```
+##Set custom load more
+
 ``` java
-mQuickAdapter.setLoadMoewFailedView(customView);
+mQuickAdapter.setLoadMoreView(new CustomLoadMoreView());
+```
+```java
+public final class CustomLoadMoreView extends LoadMoreView {
+
+    @Override public int getLayoutId() {
+        return R.layout.view_load_more;
+    }
+
+    /**
+     * If you return to true, the data will be loaded more after all the data is loaded.
+     * If you return to false, the data will be displayed after all the getLoadEndViewId () layout
+     */
+    @Override public boolean isLoadEndGone() {
+        return true;
+    }
+
+    @Override protected int getLoadingViewId() {
+        return R.id.load_more_loading_view;
+    }
+
+    @Override protected int getLoadFailViewId() {
+        return R.id.load_more_load_fail_view;
+    }
+
+    /**
+     * IsLoadEndGone () for true, you can return 0
+     * IsLoadEndGone () for false, can not return 0
+     */
+    @Override protected int getLoadEndViewId() {
+        return 0;
+    }
+}
+```
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_40">
+
+    <LinearLayout
+        android:id="@+id/load_more_loading_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ProgressBar
+            android:id="@+id/loading_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="?android:attr/progressBarStyleSmall"
+            android:layout_marginRight="@dimen/dp_4"
+            android:indeterminateDrawable="@drawable/sample_footer_loading_progress"/>
+
+        <TextView
+            android:id="@+id/loading_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_4"
+            android:text="@string/loading"
+            android:textColor="#0dddb8"
+            android:textSize="@dimen/sp_14"/>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/load_more_load_fail_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+
+        <TextView
+            android:id="@+id/tv_prompt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="#0dddb8"
+            android:text="@string/load_failed"/>
+
+    </FrameLayout>
+
+</FrameLayout>
 ```
  >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
 
