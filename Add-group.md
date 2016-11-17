@@ -26,7 +26,7 @@ public class MySection extends SectionEntity<Video> {
 
 
 ``` java
-public class SectionAdapter extends BaseSectionQuickAdapter<MySection> {
+public class SectionAdapter extends BaseSectionQuickAdapter<MySection, BaseViewHolder> {
      public SectionAdapter(int layoutResId, int sectionHeadResId, List data) {
         super(layoutResId, sectionHeadResId, data);
     }
