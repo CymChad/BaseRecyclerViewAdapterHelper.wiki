@@ -26,7 +26,7 @@ OnItemSwipeListener onItemSwipeListener = new OnItemSwipeListener() {
 custom adapter needs to inherit BaseItemDraggableAdapter
 
 ``` java
-public class ItemDragAdapter extends BaseItemDraggableAdapter<String> {
+public class ItemDragAdapter extends BaseItemDraggableAdapter<String, BaseViewHolder> {
     public ItemDragAdapter(List data) {
         super(R.layout.item_draggable_view, data);
     }
