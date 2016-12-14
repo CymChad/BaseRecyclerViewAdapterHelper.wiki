@@ -1,7 +1,7 @@
 #效果
 ![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_item.gif)
 #代码
-实体类必须继承`MultiItemEntity`，在设置数据的时候，需要给每一个数据设置`itemType`
+实体类必须实现`MultiItemEntity`，在设置数据的时候，需要给每一个数据设置`itemType`
 ```java
 public class MultipleItem implements MultiItemEntity {
     public static final int TEXT = 1;
