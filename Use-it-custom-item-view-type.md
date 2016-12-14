@@ -2,7 +2,7 @@
 ![Use it custom item view type](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_item.gif)
 
 ## Getting started
- 1. Entity must inherit ***MultiItemEntity*** 
+ 1. Entity must implements ***MultiItemEntity*** 
  
 
 ``` java
