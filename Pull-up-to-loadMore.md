@@ -3,6 +3,7 @@
 ![load_more](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/load_more.gif)
 
 # Getting started
+* * note: when loading the first page data must use ` setNewData `, otherwise will not invoke ` onLoadMoreRequested ` * *
 ```java
 // To slide to the last item callback onLoadMoreRequested method.
 mQuickAdapter.setOnLoadMoreListener(RequestLoadMoreListener);
