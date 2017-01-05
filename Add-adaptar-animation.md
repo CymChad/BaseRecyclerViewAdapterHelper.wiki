@@ -1,7 +1,7 @@
 
 
 # Show
-![animation](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/animation.gif)
+![animation](https://cloud.githubusercontent.com/assets/7698209/21666249/8498245a-d32b-11e6-80c8-103ddec5c390.gif)
 
 ## Getting started
 Just to openLoadAnimation (default ALPHAIN animation)
