@@ -1,5 +1,5 @@
 # Show
-![expandable_item](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/expandable_item.gif)
+![expandable_item](https://cloud.githubusercontent.com/assets/7698209/21666250/84983422-d32b-11e6-8e44-1887fdf752d4.gif)
 
 # Getting started
 
