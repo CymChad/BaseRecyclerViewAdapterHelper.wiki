@@ -7,7 +7,7 @@
 - 「[RecyclerView相关优秀文集](https://github.com/CymChad/CymChad.github.io)」
 - 「[BRVAH分享吧](https://github.com/CymChad/BRVAHST)」  
 
-#它能做什么？（[下载 apk](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/raw/master/demo_res/demo.apk)）
+#它能做什么？
 - **优化Adapter代码（减少百分之70%代码）**
 - **添加点击item点击、长按事件、以及item子控件的点击事件**
 - **添加加载动画（一行代码轻松切换5种默认动画）**
@@ -18,8 +18,7 @@
 - **设置空布局（比Listview的setEmptyView还要好用！）**
 - **添加拖拽item**
 
-#扩展库
-[PinnedSectionItemDecoration](https://github.com/oubowu/PinnedSectionItemDecoration)
+
 #如何使用它？
 先在 build.gradle 的 repositories 添加:
 ```
@@ -38,7 +37,7 @@
 ```
 
 #如何使用它来创建Adapter？
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/item_view.png)
+
 ```java
 public class QuickAdapter extends BaseQuickAdapter<Status> {
     public QuickAdapter() {
@@ -57,7 +56,7 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
 }
 ```
 #如何添加item点击、长按事件
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/chlid_click.gif)
+
 ```java
 mQuickAdapter.setOnRecyclerViewItemClickListener();
 mQuickAdapter.setOnRecyclerViewItemLongClickListener();
@@ -90,7 +89,7 @@ mQuickAdapter.setOnRecyclerViewItemChildClickListener(new BaseQuickAdapter.OnRec
         });
 ```
 #如何使用它添加动画？
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/animation.gif)
+
 ```java
 // 一行代码搞定（默认为渐显效果）
 quickAdapter.openLoadAnimation();
@@ -114,7 +113,7 @@ quickAdapter.openLoadAnimation(new BaseAnimation() {
                         });
 ```
 #使用它添加头部添加尾部
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/header_footer.gif)
+
 ```java
 // add
 mQuickAdapter.addHeaderView(getView());
@@ -127,7 +126,7 @@ removeAllHeaderView();
 removeAllFooterView();
 ```
 #使用它加载更多
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/load_more.gif)
+
 ```java
 mQuickAdapter.openLoadMore(PAGE_SIZE, true);
 mQuickAdapter.setOnLoadMoreListener(new BaseQuickAdapter.RequestLoadMoreListener() {
@@ -153,7 +152,7 @@ mQuickAdapter.setOnLoadMoreListener(new BaseQuickAdapter.RequestLoadMoreListener
 mQuickAdapter.setLoadingView(customView);
 ```
 #使用分组
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/section_headers.gif)
+
 ```java
 public class SectionAdapter extends BaseSectionQuickAdapter<MySection> {
      public SectionAdapter(int layoutResId, int sectionHeadResId, List data) {
@@ -176,7 +175,7 @@ public class SectionAdapter extends BaseSectionQuickAdapter<MySection> {
     }
 ```
 #如何添加多种类型item？
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_item.gif)
+
 ```java
 public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<MultipleItem> {
 
@@ -201,12 +200,12 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 }
 ```
 #使用setEmptyView
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/empty_view.gif)
+
 ```java
 mQuickAdapter.setEmptyView(getView());
 ```
 #使用拖拽与滑动删除
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/drag_item.gif)
+
 ```java
 OnItemDragListener onItemDragListener = new OnItemDragListener() {
     @Override
