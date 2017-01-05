@@ -1,4 +1,4 @@
-#Features（[download apk](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/raw/master/demo_res/demo.apk)）
+#Features
 - **Reduce lot of code.easily create RecyclerAdapter**
 - **add item click and add item long click and item chlid click**
 - **easily add RecyclerAdapter animations**
@@ -10,8 +10,7 @@
 - **add setEmptyView methods**
 - **add drag item**
 
-#Extension library
-[PinnedSectionItemDecoration](https://github.com/oubowu/PinnedSectionItemDecoration)
+
 # Get it
 Add it in your root build.gradle at the end of repositories:
 ```groovy
@@ -30,7 +29,7 @@ dependencies {
 ```
 
 #Use it create RecyclerAdapter
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/item_view.png)
+
 ```java
 public class QuickAdapter extends BaseQuickAdapter<Status> {
     public QuickAdapter() {
@@ -49,7 +48,7 @@ public class QuickAdapter extends BaseQuickAdapter<Status> {
 }
 ```
 #Use it item click and item chlid click
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/chlid_click.gif)
+
 ```java
 mQuickAdapter.setOnRecyclerViewItemClickListener(new BaseQuickAdapter.OnRecyclerViewItemClickListener() {
     @Override
@@ -87,7 +86,7 @@ mQuickAdapter.setOnRecyclerViewItemChildClickListener(new BaseQuickAdapter.OnRec
 ```
 
 #Use it add adaptar Animation
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/animation.gif)
+
 ```java
 // Turn animation
 quickAdapter.openLoadAnimation();
@@ -111,7 +110,7 @@ quickAdapter.openLoadAnimation(new BaseAnimation() {
                         });
 ```
 #Use it custom item view type
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_item.gif)
+
 ```java
 public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<MultipleItem> {
 
@@ -136,7 +135,7 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 }
 ```
 #Use it add header and footer
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/header_footer.gif)
+
 ```java
 // add
 mQuickAdapter.addHeaderView(getView());
@@ -149,7 +148,7 @@ removeAllHeaderView();
 removeAllFooterView();
 ```
 #Use it load more
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/load_more.gif)
+
 setOnLoadMoreListener
 ```java
 mQuickAdapter.openLoadMore(PAGE_SIZE, true);
@@ -176,7 +175,7 @@ public void onLoadMoreRequested() {
 mQuickAdapter.setLoadingView(customView);
 ```
 #Use it create section headers
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/section_headers.gif)
+
 ```java
 public class SectionAdapter extends BaseSectionQuickAdapter<MySection> {
      public SectionAdapter(int layoutResId, int sectionHeadResId, List data) {
@@ -199,12 +198,12 @@ public class SectionAdapter extends BaseSectionQuickAdapter<MySection> {
     }
 ```
 #Use it setEmptyView
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/empty_view.gif)
+
 ```java
 mQuickAdapter.setEmptyView(getView());
 ```
 #Use it drag and swipe item
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/drag_item.gif)
+
 ```java
 OnItemDragListener onItemDragListener = new OnItemDragListener() {
     @Override
