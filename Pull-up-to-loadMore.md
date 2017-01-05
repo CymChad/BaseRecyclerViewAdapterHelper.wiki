@@ -1,6 +1,6 @@
 
 # Show
-![load_more](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/load_more.gif)
+![load_more](https://cloud.githubusercontent.com/assets/7698209/21666257/84c50ae2-d32b-11e6-8a7f-59b7e00e78e6.gif)
 
 # Getting started
 **note: when loading the first page data must use ` setNewData `, otherwise will not invoke ` onLoadMoreRequested ` **
