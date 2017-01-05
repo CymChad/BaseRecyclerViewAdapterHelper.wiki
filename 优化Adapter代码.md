@@ -1,5 +1,5 @@
 #Item条目视图
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/item_view.png)
+![demo](https://cloud.githubusercontent.com/assets/7698209/21666256/84c3e0ae-d32b-11e6-820d-26e41464f473.png)
 #使用代码
 ```java
 public class QuickAdapter extends BaseQuickAdapter<Status, BaseViewHolder> {
