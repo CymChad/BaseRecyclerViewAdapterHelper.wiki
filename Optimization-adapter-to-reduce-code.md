@@ -1,6 +1,6 @@
 
 ### Item View
-![Item View](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/item_view.png)
+![Item View](https://cloud.githubusercontent.com/assets/7698209/21666256/84c3e0ae-d32b-11e6-820d-26e41464f473.png)
 ## Getting started
 ```java
 public class QuickAdapter extends BaseQuickAdapter<Status, BaseViewHolder> {
