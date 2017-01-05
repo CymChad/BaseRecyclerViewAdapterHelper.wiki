@@ -1,5 +1,5 @@
 #效果
-![demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_item.gif)
+![demo](https://cloud.githubusercontent.com/assets/7698209/21666260/84ee32b4-d32b-11e6-92be-121349a7d066.gif)
 #代码
 实体类必须实现`MultiItemEntity`，在设置数据的时候，需要给每一个数据设置`itemType`
 ```java
@@ -43,7 +43,7 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 }
 ```
 如有多布局有两行布局的item都是一样的，如图：
-![](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_demo.png)
+![](https://cloud.githubusercontent.com/assets/7698209/21666259/84dd82e8-d32b-11e6-914f-a7a5ac2ebe05.png)
 通过以上图片，我们可以看到，第二行还第三行的item都是ImageView，这个时候ImageView是可以被复用的，我们可以使用`GridLayoutManager`
 ```java
   multipleItemAdapter.setSpanSizeLookup(new BaseQuickAdapter.SpanSizeLookup() {
