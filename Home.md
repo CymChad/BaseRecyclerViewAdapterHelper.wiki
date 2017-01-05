@@ -1,4 +1,3 @@
-![](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/logo.jpg)  
 ## Getting started
 
 Add it in your root build.gradle at the end of repositories:
@@ -20,16 +19,8 @@ dependencies {
 }
 
 ```
-eg: VERSION_CODE =2.1.3
 
-```groovy
-dependencies {
-        compile 'com.github.CymChad:BaseRecyclerViewAdapterHelper:2.1.3'
-}
-
-```
-
-replace **VERSION_CODE** with real version name such as 2.1.3 released in [Here](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases) 
+replace **VERSION_CODE** with real version name such as released in [Here](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases) 
 > notice: **Both have to write**, or else can not be loaded successfully.
 
 # What can it do ?
