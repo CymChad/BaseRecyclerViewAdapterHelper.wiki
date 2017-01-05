@@ -1,6 +1,6 @@
 
 # Show
-![header_footer](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/header_footer.gif)
+![header_footer](https://cloud.githubusercontent.com/assets/7698209/21666254/849903b6-d32b-11e6-90f8-d88f6fdf0005.gif)
 
 ## Getting started
 add headView and footView
