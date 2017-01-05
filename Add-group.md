@@ -1,5 +1,5 @@
 # Show
-![section_headers](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/section_headers.gif)
+![section_headers](https://cloud.githubusercontent.com/assets/7698209/21666261/84f190da-d32b-11e6-93b8-fdf2e6bebdbd.gif)
 
 # Getting started
 
