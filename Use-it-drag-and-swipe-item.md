@@ -1,5 +1,5 @@
 # Show
-![](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/drag_item.gif)
+![](https://cloud.githubusercontent.com/assets/7698209/21666252/849885bc-d32b-11e6-86e1-7b856da8bf59.gif)
 
 # Getting started
 Callback to drag and slide to delete
