@@ -1,5 +1,5 @@
 # Show
-![EmptyView](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/empty_view.gif)
+![EmptyView](https://cloud.githubusercontent.com/assets/7698209/21666253/8498cb08-d32b-11e6-926e-b160e0c9a11b.gif)
 
 # Getting started
 
