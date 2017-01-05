@@ -1,5 +1,5 @@
 ## Show
-![Use it custom item view type](https://github.com/AllenCoder/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_item.gif)
+![Use it custom item view type](https://cloud.githubusercontent.com/assets/7698209/21666260/84ee32b4-d32b-11e6-92be-121349a7d066.gif)
 
 ## Getting started
  1. Entity must implements ***MultiItemEntity*** 
@@ -53,7 +53,7 @@ public class MultipleItemQuickAdapter extends BaseMultiItemQuickAdapter<Multiple
 }
 ```
 If there are multiple layout item two rows layout is the same, as shown:
-![multiple_demo](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/blob/master/demo_res/multiple_demo.png)
+![multiple_demo](https://cloud.githubusercontent.com/assets/7698209/21666259/84dd82e8-d32b-11e6-914f-a7a5ac2ebe05.png)
 
 Through the above picture, we can see that the second line is the third line item also ImageView, this time ImageView can be reused, we can use GridLayoutManager
 ``` java
