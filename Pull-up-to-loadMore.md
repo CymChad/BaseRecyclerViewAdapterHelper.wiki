@@ -3,7 +3,7 @@
 ![load_more](https://cloud.githubusercontent.com/assets/7698209/21666257/84c50ae2-d32b-11e6-8a7f-59b7e00e78e6.gif)
 
 # Getting started
-**note: when loading the first page data must use ` setNewData `, otherwise will not invoke ` onLoadMoreRequested ` **
+
 ```java
 // To slide to the last item callback onLoadMoreRequested method.
 mQuickAdapter.setOnLoadMoreListener(RequestLoadMoreListener);
