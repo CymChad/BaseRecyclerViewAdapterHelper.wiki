@@ -25,6 +25,11 @@ remove all headView and footView
 mQuickAdapter.removeAllHeaderView();
 mQuickAdapter.removeAllFooterView();
 ```
+Extension methods
+```java
+setHeaderAndEmpty
+setHeaderFooterEmpty
+```
  >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
 
 
