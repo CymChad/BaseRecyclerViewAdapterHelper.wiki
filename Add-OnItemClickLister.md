@@ -24,6 +24,17 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ## Use it item child click
 
 - first you should register child view id  in adapter
+
+> Item bindings distribute click events based on the order of binding 
+
+-------------------------- 
+  helper. addOnClickListener(R.id.a).addOnClickListener(R.id.b)
+  
+-------------------------- 
+  helper. addOnClickListener(R.id.b).addOnClickListener(R.id.a)
+  
+--------------
+  
 ``` 
  @Override
     protected void convert(BaseViewHolder viewHolder, Status item) {
@@ -51,6 +62,21 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 ```
 ## Use it item child long click
 - first register child view id in adapter
+
+
+> Item bindings distribute click events based on the order of binding 
+
+-------------------------- 
+  helper.addOnLongClickListener(R.id.a).addOnLongClickListener(R.id.b)
+  
+-------------------------- 
+  helper.addOnLongClickListener(R.id.b).addOnLongClickListener(R.id.a)
+  
+--------------
+
+
+item 
+
 ```java
  @Override
     protected void convert(BaseViewHolder helper, Status item) {
@@ -63,7 +89,9 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
 
     }
 ```
+
 - and then
+- 
 ```java
  mRecyclerView.addOnItemTouchListener(new OnItemChildLongClickListener( ) {
             @Override
@@ -72,6 +100,7 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
             }
         });
 ```
+
 ## if you wish to implement various forms of click
 override differnet click 
 ```
