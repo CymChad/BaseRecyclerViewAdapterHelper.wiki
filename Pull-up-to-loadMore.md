@@ -36,9 +36,9 @@ mQuickAdapter.setOnLoadMoreListener(new BaseQuickAdapter.RequestLoadMoreListener
 
                 }, delayMillis);
             }
-        });
+        }, mReyclerView);
 ```
-**Note: data is added in the `onLoadMoreRequested` to `mRecyclerView.post` the `Runnable`, can appear otherwise: always call this method while RecyclerView is computing a layout or scrolling.**
+
 
 After loading is completed
 ```java
