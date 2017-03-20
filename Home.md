@@ -43,7 +43,7 @@ The version code of the latest release can be found [here](https://github.com/Cy
 
           Bring back ListView's support for HeadView and FootView.
 
- - [Pull-to-refresh](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Pull-up-to-loadMore)
+ - [Auto load more](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Pull-up-to-loadMore)
 
           Supports custom layouts
 
