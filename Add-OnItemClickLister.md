@@ -23,7 +23,7 @@ adapter.setOnItemClickListener(new BaseQuickAdapter.OnItemClickListener() {
         });
 ```
 ## Use it item child click
-
+```java
  @Override
     protected void convert(BaseViewHolder viewHolder, Status item) {
         viewHolder.setText(R.id.tweetName, item.getUserName())
