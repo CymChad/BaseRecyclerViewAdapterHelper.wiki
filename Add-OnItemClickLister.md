@@ -1,41 +1,29 @@
 ## Use it item click
 
 ``` java
-mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
-
+adapter.setOnItemClickListener(new BaseQuickAdapter.OnItemClickListener() {
             @Override
-            public void SimpleOnItemClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-
+            public void onItemClick(BaseQuickAdapter adapter, View view, int position) {
+                Log.d(TAG, "onItemClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemClick" + position, Toast.LENGTH_SHORT).show();
             }
         });
+        
 ```
 ## Use it item long click
 
 ``` java
- mRecyclerView.addOnItemTouchListener(new OnItemLongClickListener( ) {
+ adapter.setOnItemLongClickListener(new BaseQuickAdapter.OnItemLongClickListener() {
             @Override
-            public void SimpleOnItemLongClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-
+            public boolean onItemLongClick(BaseQuickAdapter adapter, View view, int position) {
+                Log.d(TAG, "onItemLongClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemLongClick" + position, Toast.LENGTH_SHORT).show();
+                return false;
             }
         });
 ```
 ## Use it item child click
 
-- first you should register child view id  in adapter
-
-> Item bindings distribute click events based on the order of binding 
-
--------------------------- 
-  helper. addOnClickListener(R.id.a).addOnClickListener(R.id.b)
-  
--------------------------- 
-  helper. addOnClickListener(R.id.b).addOnClickListener(R.id.a)
-  
---------------
-  
-``` 
  @Override
     protected void convert(BaseViewHolder viewHolder, Status item) {
         viewHolder.setText(R.id.tweetName, item.getUserName())
@@ -52,30 +40,16 @@ mRecyclerView.addOnItemTouchListener(new OnItemClickListener( ){
  
 
 ``` java
-  mRecyclerView.addOnItemTouchListener(new OnItemChildClickListener( ) {
+adapter.setOnItemChildClickListener(new BaseQuickAdapter.OnItemChildClickListener() {
             @Override
-            public void SimpleOnItemChildClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-
+            public boolean onItemChildClick(BaseQuickAdapter adapter, View view, int position) {
+                Log.d(TAG, "onItemChildClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemChildClick" + position, Toast.LENGTH_SHORT).show();
+                return false;
             }
         });
 ```
 ## Use it item child long click
-- first register child view id in adapter
-
-
-> Item bindings distribute click events based on the order of binding 
-
--------------------------- 
-  helper.addOnLongClickListener(R.id.a).addOnLongClickListener(R.id.b)
-  
--------------------------- 
-  helper.addOnLongClickListener(R.id.b).addOnLongClickListener(R.id.a)
-  
---------------
-
-
-item 
 
 ```java
  @Override
@@ -93,38 +67,13 @@ item
 - and then
 - 
 ```java
- mRecyclerView.addOnItemTouchListener(new OnItemChildLongClickListener( ) {
-            @Override
-            public void SimpleOnItemChildLongClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-            }
-        });
-```
-
-## if you wish to implement various forms of click
-override differnet click 
-```
- mRecyclerView.addOnItemTouchListener(new SimpleClickListener() {
-            @Override
-            public void onItemClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-            }
-
-            @Override
-            public void onItemLongClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-            }
-
-            @Override
-            public void onItemChildClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
-            }
-
+adapter.setOnItemChildLongClickListener(new BaseQuickAdapter.OnItemChildLongClickListener() {
             @Override
             public void onItemChildLongClick(BaseQuickAdapter adapter, View view, int position) {
-                Toast.makeText(RecyclerClickItemActivity.this, "" + Integer.toString(position), Toast.LENGTH_SHORT).show();
+                Log.d(TAG, "onItemChildLongClick: ");
+                Toast.makeText(ItemClickActivity.this, "onItemChildLongClick" + position, Toast.LENGTH_SHORT).show();
             }
         });
-```		
+```	
 
  >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
