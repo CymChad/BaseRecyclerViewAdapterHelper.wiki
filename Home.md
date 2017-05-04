@@ -1,3 +1,5 @@
+![](https://cloud.githubusercontent.com/assets/7698209/25510674/8dae183e-2bf4-11e7-9cd5-525227bfd7d9.jpg)  
+
 ## Getting started
 
 Add it in your root build.gradle at the end of repositories:
