@@ -1,5 +1,5 @@
 # Show
-![EmptyView](https://cloud.githubusercontent.com/assets/7698209/21666253/8498cb08-d32b-11e6-926e-b160e0c9a11b.gif)
+![EmptyView](https://user-images.githubusercontent.com/7698209/30015055-a63075c6-9181-11e7-8e47-afa430593c28.gif)
 
 # Getting started
 
