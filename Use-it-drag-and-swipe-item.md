@@ -1,5 +1,5 @@
 # Show
-![](https://cloud.githubusercontent.com/assets/7698209/21666252/849885bc-d32b-11e6-86e1-7b856da8bf59.gif)
+![](https://user-images.githubusercontent.com/7698209/30015057-a6446cf2-9181-11e7-9458-8ab83de21aab.gif)
 
 # Getting started
 Callback to drag and slide to delete
