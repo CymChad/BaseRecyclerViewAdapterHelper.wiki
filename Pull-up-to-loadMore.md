@@ -1,6 +1,6 @@
 
 # Show
-![load_more](https://cloud.githubusercontent.com/assets/7698209/21666257/84c50ae2-d32b-11e6-8a7f-59b7e00e78e6.gif)
+![load_more](https://user-images.githubusercontent.com/7698209/30015051-a60df17c-9181-11e7-9644-485a52c8a7d0.gif)
 
 # Getting started
 
