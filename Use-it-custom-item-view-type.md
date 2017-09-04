@@ -1,5 +1,5 @@
 ## Show
-![Use it custom item view type](https://cloud.githubusercontent.com/assets/7698209/21666260/84ee32b4-d32b-11e6-92be-121349a7d066.gif)
+![Use it custom item view type](https://user-images.githubusercontent.com/7698209/30015053-a6263d40-9181-11e7-8b56-cb44125d4a7b.gif)
 
 ## Getting started
  1. Entity must implements ***MultiItemEntity*** 
