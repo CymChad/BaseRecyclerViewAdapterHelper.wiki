@@ -1,6 +1,6 @@
 
 # Show
-![header_footer](https://cloud.githubusercontent.com/assets/7698209/21666254/849903b6-d32b-11e6-90f8-d88f6fdf0005.gif)
+![header_footer](https://user-images.githubusercontent.com/7698209/30015052-a60f5fbc-9181-11e7-9c74-3998afc6f2c8.gif)
 
 ## Getting started
 add headView and footView
