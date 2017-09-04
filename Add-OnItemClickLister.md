@@ -1,6 +1,6 @@
 ## Use it item click ( Currently ,we support two way  to setting click event ,you can choose any one )
 
-
+![](https://user-images.githubusercontent.com/7698209/30015049-a604c26e-9181-11e7-97f3-93680b1557d0.gif)
 
 > 一 adapter.setOnItemClickListener(listener)
 
