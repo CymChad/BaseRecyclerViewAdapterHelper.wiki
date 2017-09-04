@@ -1,7 +1,7 @@
 
 
 # Show
-![animation](https://cloud.githubusercontent.com/assets/7698209/21666249/8498245a-d32b-11e6-80c8-103ddec5c390.gif)
+![animation](https://user-images.githubusercontent.com/7698209/30015050-a60706b4-9181-11e7-91a5-5444ba193aa1.gif)
 
 ## Getting started
 Just to openLoadAnimation (default ALPHAIN animation)
