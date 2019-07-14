@@ -33,7 +33,7 @@ The version code of the latest release can be found [here](https://github.com/Cy
     - OnItemChildClickListener
     - OnItemLongClickListener
     - OnItemChildLongClickListener
-
+ - [DiffUtil](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/DiffUtil#diffutil)
  - [Adaptar animation](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Add-adaptar-animation)
 
     - Comes with five default animations.
