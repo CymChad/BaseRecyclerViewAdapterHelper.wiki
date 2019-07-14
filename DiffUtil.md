@@ -16,7 +16,7 @@ public class DiffDemoCallback extends BaseQuickDiffCallback<DiffUtilDemoEntity> 
      */
     @Override
     protected boolean areItemsTheSame(DiffUtilDemoEntity oldItem, DiffUtilDemoEntity newItem) {
-……
+
     }
 
     /**
@@ -28,7 +28,7 @@ public class DiffDemoCallback extends BaseQuickDiffCallback<DiffUtilDemoEntity> 
      */
     @Override
     protected boolean areContentsTheSame(DiffUtilDemoEntity oldItem, DiffUtilDemoEntity newItem) {
-……
+
     }
 
     /**
@@ -42,7 +42,7 @@ public class DiffDemoCallback extends BaseQuickDiffCallback<DiffUtilDemoEntity> 
      */
     @Override
     protected Object getChangePayload(DiffUtilDemoEntity oldItem, DiffUtilDemoEntity newItem) {
-……
+
     }
 }
 ```
@@ -60,7 +60,7 @@ The `convertPayloads()` method is implemented in `BaseQuickAdapter` for view upd
     @Override
     protected void convertPayloads(BaseViewHolder helper, DiffUtilDemoEntity item, @NonNull List<Object> payloads) {
         for (Object p : payloads) {
-……
+
         }
     }
 ```
