@@ -80,7 +80,7 @@ Users can directly use `DiffUtil.Callback` to perform diff calculations themselv
 So the adapter does not care about the diff calculation process, the user can do it synchronously or asynchronously.
 Use this method:
 ```java
-setNewDiffData(DiffUtil.DiffResult, List)}
+setNewDiffData(DiffUtil.DiffResult, List)
 ```
 Example：
 ```java
