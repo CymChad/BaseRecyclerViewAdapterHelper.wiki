@@ -75,3 +75,28 @@ When updating a single item, use the following method:
 ```java
 mAdapter.notifyItemChanged(0, "payload info");
 ```
+## Async Diff & Original DiffUtil.Callback
+Users can directly use `DiffUtil.Callback` to perform diff calculations themselves and set the results to the adapter.
+So the adapter does not care about the diff calculation process, the user can do it synchronously or asynchronously.
+Use this method:
+```java
+setNewDiffData(DiffUtil.DiffResult, List)}
+```
+Example：
+```java
+new Thread(new Runnable() {
+    @Override
+    public void run() {
+        final List<DiffUtilDemoEntity> newData = getNewList();
+        DiffDemoCallback callback = new DiffDemoCallback(newData);
+        final DiffUtil.DiffResult diffResult = DiffUtil.calculateDiff(callback, false);
+        runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                mAdapter.setNewDiffData(diffResult, newData);
+            }
+        });
+    }
+}).start();
+```
+>Warning: You should do multi-thread management yourself to prevent memory leaks
