@@ -41,7 +41,7 @@ implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-alpha8"
 LoadStateAdapter
 "加载更多"、"向上加载"都继承于此
 
-### 首部加载更多
+### [首部加载更多](首部加载更多（向上加载更多）)
 LeadingLoadStateAdapter
 可继承此类，实现自定义样式
 ##### 默认样式的实现
