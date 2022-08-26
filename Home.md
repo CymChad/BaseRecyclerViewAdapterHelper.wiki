@@ -27,7 +27,7 @@ implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-alpha8"
 [BaseMultiItemAdapter](BaseMultiItemAdapter)
 
 ### Differ Adapter
-BaseDifferAdapter
+[BaseDifferAdapter](BaseDifferAdapter)
 
 ### 只有单个 item 情况下的 Adapter
 BaseSingleItemAdapter
