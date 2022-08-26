@@ -47,7 +47,7 @@ LeadingLoadStateAdapter
 ##### 默认样式的实现
 DefaultLeadingLoadStateAdapter
 
-### 尾部加载更多
+### [尾部加载更多](尾部加载更多（向下加载更多）)
 TrailingLoadStateAdapter
 可继承此类，实现自定义样式
 ##### 默认样式的实现
