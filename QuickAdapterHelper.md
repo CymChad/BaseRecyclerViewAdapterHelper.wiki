@@ -6,7 +6,7 @@
 通过此工具类包装以后，可以得到一个对外的adapter，用于设置给`RecyclerView`。
 
 ## 前言：`ConcatAdapter`介绍
-`ConcatAdapter` 是官方提供的类。我们之前常常遇到一种场景：即`Adapter`里有很多的`ItemType`，导致Adapter内部逻辑交织，内容庞大，对于数据的刷新，变得难以操作，一不小心就因为index的计算错误，而导致各种各样的问题，通常这样的代码难以维护。
+[ConcatAdapter](https://medium.com/androiddevelopers/merge-adapters-sequentially-with-mergeadapter-294d2942127a) 是官方提供的类。我们之前常常遇到一种场景：即`Adapter`里有很多的`ItemType`，导致Adapter内部逻辑交织，内容庞大，对于数据的刷新，变得难以操作，一不小心就因为index的计算错误，而导致各种各样的问题，通常这样的代码难以维护。
 之前的`BRVAH`为了解决这样的问题，提供了各种**多类型Adapter**，包括很多三方库也是这样做的，但是依然不能解决的问题就是：如何精准有安全稳定的刷新数据。
 
 为此，官方推出了`ConcatAdapter`，此与系统版本无关，只需要升级你`Jetpack`的`RecycleView`版本即可。
