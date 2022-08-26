@@ -30,10 +30,10 @@ implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-alpha8"
 [BaseDifferAdapter](BaseDifferAdapter)
 
 ### 只有单个 item 情况下的 Adapter
-BaseSingleItemAdapter
+[BaseSingleItemAdapter](BaseSingleItemAdapter)
 
 ### 多类型 Adapter 组合（包含“加载更多”）
-QuickAdapterHelper
+[QuickAdapterHelper](QuickAdapterHelper)
 内部通过`ConcatAdapter`组合各类型`Adapter`，其中包括实现“加载更多”功能
 
 ## 加载更多
