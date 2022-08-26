@@ -1,71 +1,65 @@
-## Getting started
+# **本文档仅针对 4.x 版本**
+***3.x → 4.x 是不兼容升级***
+***
+# 前言
+4.x 完善了多项升级，遵照**Kotlin First**，彻底的重构解决了多项问题，带来了更稳定的功能：
+- “向下加载更多”的代码更加简洁，解决了加载卡顿问题
+- “向上加载”获得了与“向下加载更多”同样的代码等级，“向上加载”现在更加完整
+- `BaseQuickAdapter`支持了`ConcatAdapter`，不会因为`ItemType`被重写而导致的错误
+- 更加解耦的代码设计，通过`ConcatAdapter`来组合不同类型，例如：“加载更多”、头部、尾部
+- 完整的`Differ`支持
+- 规范的API命名
 
-Add it in your root build.gradle at the end of repositories:
+***
+# 开始
+*从v4开始，本库将会上传至maven中央仓库，不需要再添加三方仓库配置了。*
 
-```groovy
-allprojects {
-	repositories {
-		...
-		maven { url "https://jitpack.io" }
-	}
-}
+一句话引入本库
+```
+implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-alpha8"
 ```
 
-Add the dependency
+# Adapter 类型
+### 基础类型 Adapter
+BaseQuickAdapter
 
-```groovy
-dependencies {
-        compile 'com.github.CymChad:BaseRecyclerViewAdapterHelper:VERSION_CODE'
-}
+### 多类型布局 Adapter
+BaseMultiItemAdapter
 
-```
-The version code of the latest release can be found [here](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases).
+### Differ Adapter
+BaseDifferAdapter
 
-# Features
+### 只有单个 item 情况下的 Adapter
+BaseSingleItemAdapter
 
- - [Reducing boilerplate adapter code](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Optimization-adapter-to-reduce-code)
+### 多类型 Adapter 组合（包含“加载更多”）
+QuickAdapterHelper
+内部通过`ConcatAdapter`组合各类型`Adapter`，其中包括实现“加载更多”功能
 
-          BRVAH requires 70% less code than the original adapter.
+## 加载更多
+### 加载状态的父类
+LoadStateAdapter
+"加载更多"、"向上加载"都继承于此
 
- - [Item click and item chlid click listeners](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Add-OnItemClickLister)
+### 首部加载更多
+LeadingLoadStateAdapter
+可继承此类，实现自定义样式
+##### 默认样式的实现
+DefaultLeadingLoadStateAdapter
 
-    - OnItemClickListener
-    - OnItemChildClickListener
-    - OnItemLongClickListener
-    - OnItemChildLongClickListener
- - [DiffUtil](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/DiffUtil#diffutil)
- - [Adaptar animation](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Add-adaptar-animation)
+### 尾部加载更多
+TrailingLoadStateAdapter
+可继承此类，实现自定义样式
+##### 默认样式的实现
+DefaultTrailingLoadStateAdapter
 
-    - Comes with five default animations.
-    - Easily configuratable with a single line of code.
+****
+# ViewHolder 类型
+### QuickViewHolder
+快速使用的 ViewHolder 类
 
- - [Header and footer](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Add-footview-and-headview)
+### DataBindingHolder
+ViewDataBinding 的便捷类
 
-          Bring back ListView's support for HeadView and FootView.
-
- - [Auto load more](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Pull-up-to-loadMore)
-
-          Supports custom layouts
-
- - [Item grouping](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Add-group)
-
-          Allows items to be grouped into sections with custom header for each section.
-
- - [Heterogenous layouts inside recyclerView](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Use-it-custom-item-view-type)
-
- - [Showing a custom view when adapter is empty](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Use-it-setEmptyView)
-
-          Set with setEmptyView()
-
- - [Draggable and swipeable item](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Use-it-drag-and-swipe-item)
-
- - [Expandable item](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Expandable-Item)
-
-    - More powerful than ExpandableListView
-    - Supports nesting
-
- - [Custom BaseViewHolder](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/wiki/Use-Custom-BaseViewHolder)
-
- >[**Welcome**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) |  [**New issue**](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/issues)
-
-
+***
+# 拖拽功能
