@@ -21,7 +21,7 @@ implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-alpha8"
 
 # Adapter 类型
 ### 基础类型 Adapter
-BaseQuickAdapter
+[BaseQuickAdapter](BaseQuickAdapter)
 
 ### 多类型布局 Adapter
 BaseMultiItemAdapter
