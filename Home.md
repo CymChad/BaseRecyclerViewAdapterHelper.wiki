@@ -25,7 +25,7 @@ implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-beta02"
 ```
 
 # Adapter 类型
-### 基础类型 Adapter（包含点击事件、数据操作、动画）
+### 基础类型 Adapter（包含点击事件、数据操作、动画、空视图）
 [BaseQuickAdapter](BaseQuickAdapter)
 
 ### 多类型布局 Adapter
