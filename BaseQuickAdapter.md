@@ -196,7 +196,7 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
     ```kotlin
     mAdapter.emptyView = view
     ```
-
+- 注意：如果你使用 `GridLayoutManager `，请切换至 `QuickGridLayoutManager`，否则空布局无法铺满
 ## 更多用法
 - 自定义返回 `itemViewType`
     ```kotlin
