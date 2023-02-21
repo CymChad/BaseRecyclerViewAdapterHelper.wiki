@@ -44,9 +44,9 @@
 // 使用 Builder 创建 QuickAdapterHelper 对象，这里需要传入你的列表 mAdapter
 val helper = QuickAdapterHelper.Builder(mAdapter)
     // 设置尾部"加载更多"
-    .setTrailingLoadStateAdapter()
+    .setTrailingLoadStateAdapter(...)
     // 设置首部“加载更多”
-    .setLeadingLoadStateAdapter()
+    .setLeadingLoadStateAdapter(...)
     // 设置 ConcatAdapter 的配置
     .setConfig()
     .build()
