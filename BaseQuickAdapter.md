@@ -40,6 +40,7 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
 
         override fun onBindViewHolder(holder: QuickViewHolder, position: Int, item: Status?) {
             // 设置item数据
+            holder.getView(R.id.xxxx)
         }
 
     }
