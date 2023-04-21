@@ -68,5 +68,4 @@ DefaultTrailingLoadStateAdapter
 ViewDataBinding 的便捷类
 
 ***
-# 拖拽功能
-文档编写中...
+# [拖拽功能](拖拽功能（DragAndSwipeDataCallback）)
