@@ -21,7 +21,7 @@
 
 一句话引入本库
 ```
-implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-beta10"
+implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper:4.0.0-beta12"
 ```
 
 # Adapter 类型
