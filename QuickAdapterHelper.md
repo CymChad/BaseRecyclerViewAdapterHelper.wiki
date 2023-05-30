@@ -1,7 +1,7 @@
 # QuickAdapterHelper
 > 工具类，用于构造“加载更多”、头部尾部、组合Adapter等功能
 
-此类的本质是使用 `ConcatAdapter` 进行组合，从而实现“向上加载”、“向下加载”功能。
+此类的本质是使用 `ConcatAdapter` 进行组合，从而实现“向上加载”、“向下加载”、“头部”、“尾部”的功能。
 
 通过此工具类包装以后，可以得到一个对外的adapter，用于设置给`RecyclerView`。
 
