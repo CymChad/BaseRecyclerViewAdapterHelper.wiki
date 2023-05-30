@@ -79,20 +79,9 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
     }
     ```
 
-## 数据操作
-- 设置数据集合
-    ```kotlin
-    adapter.submitList(list)
-    ```
-
-- 修改某一位置的数据
-    ```kotlin
-    //修改index为1处的数据
-    adapter[1] = data
-    ```
-
 ## 点击事件（扩展）
 - 去除点击抖动（双击）的点击方法
+默认500毫米间隔，可以传递参数修改。
     ```kotlin
         // item 去除点击抖动的扩展方法
         adapter.setOnDebouncedItemClick { adapter, view, position ->
@@ -105,6 +94,18 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
         adapter.addOnDebouncedChildClick { adapter, view, position ->
             
         }
+    ```
+
+## 数据操作
+- 设置数据集合
+    ```kotlin
+    adapter.submitList(list)
+    ```
+
+- 修改某一位置的数据
+    ```kotlin
+    //修改index为1处的数据
+    adapter[1] = data
     ```
 
 - 新增数据
