@@ -91,6 +91,22 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
     adapter[1] = data
     ```
 
+## 点击事件（扩展）
+- 去除点击抖动（双击）的点击方法
+    ```kotlin
+        // item 去除点击抖动的扩展方法
+        adapter.setOnDebouncedItemClick { adapter, view, position ->
+            
+        }
+    ```
+
+    ```kotlin
+        // item Child 去除点击抖动的扩展方法
+        adapter.addOnDebouncedChildClick { adapter, view, position ->
+            
+        }
+    ```
+
 - 新增数据
     ```kotlin
     // 尾部新增数据
