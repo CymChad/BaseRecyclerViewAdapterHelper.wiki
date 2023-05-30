@@ -51,7 +51,7 @@ val helper = QuickAdapterHelper.Builder(mAdapter)
     .setConfig(……)
     .build()
 
-// RecyclerView 必须使用 helper 提供的 adapter
+// 注意⚠️：RecyclerView 必须使用 helper 提供的 adapter
 recyclerView.adapter = helper.adapter
 ```
 
