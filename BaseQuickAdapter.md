@@ -206,6 +206,10 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
 
 ## 空视图
 空视图只会在无数据的情况下显示
+- 是否使用空布局（默认 false）
+    ```kotlin
+    adapter.isEmptyViewEnable = false
+    ```
 - 使用`Layout Id`
     ```kotlin
     adapter.setEmptyViewLayout(context, R.layout.loading_view)
