@@ -147,7 +147,7 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
 - 获取Item数据的索引
     ```kotlin
     // 如果返回 -1，表示不存在
-    adapter.getItemPosition(data)
+    adapter.itemIndexOfFirst(data)
     ```
 
 - 根据索引，获取Item数据
