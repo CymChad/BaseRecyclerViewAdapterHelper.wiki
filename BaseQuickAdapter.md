@@ -138,7 +138,7 @@ v4与以往版本不同，`BaseQuickAdapter`不在提供其他复杂功能（例
     adapter.swap(1, 3)
     ```
 
-- 移动数据位置，（注意和 swap 的区别）
+- 移动数据位置（注意和 swap 的区别）
     ```kotlin
     // 交换两个位置的数据
     adapter.move(1, 3)
