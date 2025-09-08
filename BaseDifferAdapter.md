@@ -2,8 +2,11 @@
 > 继承自`BaseQuickAdapter`
 
 **此类已过期！请勿再直接使用。`BaseQuickAdapter`已经集成`Diff`功能**
+
 **此类已过期！请勿再直接使用。`BaseQuickAdapter`已经集成`Diff`功能**
+
 **此类已过期！请勿再直接使用。`BaseQuickAdapter`已经集成`Diff`功能**
+
 
 此类使用`Differ`方式来管理数据，进行数据的局部刷新。新旧数据的差异化对比是异步的，不会导致UI阻塞，不仅适合常用列表，也适合超大数据列表、超频繁的数据刷新列表（例如：股票实时涨跌列表）
 
