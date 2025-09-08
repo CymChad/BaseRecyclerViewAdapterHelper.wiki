@@ -31,8 +31,8 @@ implementation("io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.2.0")
 ### 多类型布局 Adapter
 [BaseMultiItemAdapter](BaseMultiItemAdapter)
 
-～～### Differ Adapter（已过期）～～
-～～[BaseDifferAdapter](BaseDifferAdapter)～～
+### ~~Differ Adapter（已过期）~~
+~~[BaseDifferAdapter](BaseDifferAdapter)~~
 
 ### 树形节点展开的 Adapter
 [BaseNodeAdapter](BaseNodeAdapter)
