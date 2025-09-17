@@ -21,7 +21,7 @@
 
 一句话引入本库
 ```
-implementation("io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.2.2")
+implementation("io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.2.3")
 ```
 
 # Adapter 类型（暂无 BaseNoteAdapter）
