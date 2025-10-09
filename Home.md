@@ -11,9 +11,9 @@
 - 规范的API命名
 
 # Demo
-[Google云盘](https://drive.google.com/file/d/1m_kcKExlK0_wDbGeT8BLGR5rhvI8Kx6o/view?usp=drive_link)
+[Google云盘](https://drive.google.com/file/d/1rlOQ_wdQMvD19DXL1XfRnRPZ_HFCe_p2/view?usp=sharing)
 
-[国内云盘](https://wwxd.lanzoue.com/iX7EC1e1sqlc)
+[国内云盘](https://wwxd.lanzouw.com/iTFwm37zv7yd)
 
 ***
 # 开始
@@ -21,7 +21,7 @@
 
 一句话引入本库
 ```
-implementation("io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.2.3")
+implementation("io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.3.0")
 ```
 
 # Adapter 类型（暂无 BaseNoteAdapter）
